@@ -4,7 +4,8 @@
 -user_id 일치시 user get,put 허용
 <li> mypage/<int:user_id>/status/
 -작업중
-<li> mypage/<int:user_id>/introduction/
+<li> mypage/<int:user_id>/introduction/ <br>
+![mypage_introduction](back/images/mypage/my_page_introduction.PNG) <br>
 -user_id 일치시 user get,post,put 허용
 <li> mypage/<int:user_id>/-<int:ci_id>/notice/
 -ci_id 일치시 recruit_notice get 허용
