@@ -1,21 +1,21 @@
-<li> mypage/<int:user_id>/
+<li> mypage/<int:user_id>/ </li>
 -작업중
-<li> mypage/<int:user_id>/edit/
+<li> mypage/<int:user_id>/edit/ </li>
 
 ![mypage_introduction](https://github.com/underlier12/MoZIP/blob/develop/back/images/mypage/mypage_edit.PNG)
 
 -user_id 일치시 user get,put 허용
-<li> mypage/<int:user_id>/status/
+<li> mypage/<int:user_id>/status/</li>
 
 ![mypage_introduction](https://github.com/underlier12/MoZIP/blob/develop/back/images/mypage/mypage_status.PNG)
 
-- user_id 일치시 user_club get 허용
-<li> mypage/<int:user_id>/introduction/ <br>
+-user_id 일치시 user_club get 허용
+<li> mypage/<int:user_id>/introduction/ </li>
 
 ![mypage_introduction](https://github.com/underlier12/MoZIP/blob/develop/back/images/mypage/my_page_introduction.PNG)
 
 -user_id 일치시 user get,post,put 허용
-<li> mypage/<int:user_id>/-<int:ci_id>/notice/
+<li> mypage/<int:user_id>/-<int:ci_id>/notice/ </li>
 
 
 -ci_id 일치시 recruit_notice get 허용
