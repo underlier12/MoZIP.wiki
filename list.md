@@ -1,1 +1,2 @@
 <li><a href = "https://github.com/underlier12/MoZIP/wiki/list-all">list/all</li>
+<li><a href = "https://github.com/underlier12/MoZIP/wiki/list-academy">list/academy</li>
