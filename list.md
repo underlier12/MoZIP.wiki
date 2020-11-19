@@ -1,3 +1,4 @@
-<li><a href = "https://github.com/underlier12/MoZIP/wiki/list-all">list/all</li>
-<li><a href = "https://github.com/underlier12/MoZIP/wiki/list-academy">list/academy</li>
-<li><a href = "https://github.com/underlier12/MoZIP/wiki/list-art">list/art</li>
+<li><a href = "https://github.com/underlier12/MoZIP/wiki/list-all">list/all/</li>
+<li><a href = "https://github.com/underlier12/MoZIP/wiki/list-academy">list/academy/</li>
+<li><a href = "https://github.com/underlier12/MoZIP/wiki/list-art">list/art/</li>
+<li><a href = "https://github.com/underlier12/MoZIP/wiki/list-networking-">list/networking/</li>
