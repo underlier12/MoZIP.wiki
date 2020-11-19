@@ -1,4 +1,4 @@
-# list/academy
+# list/academy/
 
 *  HTTP 200 OK
 * Allow: GET, HEAD, OPTIONS
