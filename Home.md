@@ -1,4 +1,4 @@
 [back]
 <li><a href="https://github.com/underlier12/MoZIP/wiki/User---Mypage">user-mypage</li>
-<li><a href="https://github.com/underlier12/MoZIP/wiki/list">list</li>
-<li><a href="https://github.com/underlier12/MoZIP/wiki/circle">circle</li>
+<li><a href="https://github.com/underlier12/MoZIP/wiki/list">list(일부분있음)</li>
+<li><a href="https://github.com/underlier12/MoZIP/wiki/circle">circle(아직없음)</li>
