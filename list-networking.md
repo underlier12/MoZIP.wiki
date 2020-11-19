@@ -1,5 +1,6 @@
 # list/networking/
 
+*  GET /list/networking/
 *  HTTP 200 OK
 * Allow: GET, HEAD, OPTIONS
 * Content-Type: application/json
