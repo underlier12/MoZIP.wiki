@@ -1,4 +1,4 @@
-# list/all
+# list/all/
 
 *  GET /list/all/
 * HTTP 200 OK
