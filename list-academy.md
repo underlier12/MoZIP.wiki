@@ -1,5 +1,6 @@
 # list/academy/
 
+*  GET /list/academy/
 *  HTTP 200 OK
 * Allow: GET, HEAD, OPTIONS
 * Content-Type: application/json
