@@ -1,5 +1,6 @@
 # list/sports/
 
+*  GET /list/sports/
 *  HTTP 200 OK
 * Allow: GET, HEAD, OPTIONS
 * Content-Type: application/json
