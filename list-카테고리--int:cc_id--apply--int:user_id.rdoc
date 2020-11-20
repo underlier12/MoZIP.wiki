@@ -1,4 +1,5 @@
 list/카테고리/<int:cc_id>/apply/<int:user_id>/
+
 GET /list/academy/3/apply/1/
 HTTP 200 OK
 Allow: GET, POST, HEAD, OPTIONS
@@ -29,6 +30,8 @@ recruit_format: 지원 관련 동아리 정보
     "document":{"좋아하는 영화는?":"", "좋아하는 음식은?":""},
     "rf_id":"1format"
 }
+
+
 user_recordQ: 오른쪽에 지원자 자기소개함에 있는 정보
 {
     "user_id":"1",
@@ -37,5 +40,6 @@ user_recordQ: 오른쪽에 지원자 자기소개함에 있는 정보
         "Q2":{"0":"자기소개", "1":"안녕하세요"}
     }
 }
+
 
 POST는 아직..ㅜㅜ
