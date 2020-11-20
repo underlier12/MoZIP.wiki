@@ -30,7 +30,7 @@
     "poster": "p1",
     "card_image": "['c1', 'c2', 'c3', 'c4', 'c5']",
     "club_id": -1,
-    "types": "3"
+    "types": "2"
 }
 
 types는 서류전형할떄 그 type입니다
