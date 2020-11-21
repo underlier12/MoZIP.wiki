@@ -1,5 +1,6 @@
 http://3.35.234.131:8000/list/academy/1/
 
+
 HTTP 200 OK
 Allow: GET, POST, HEAD, OPTIONS
 Content-Type: application/json
@@ -10,28 +11,35 @@ Vary: Accept
     "name": "Tave",
     "information": "4차 산업혁명 동아리",
     "category": "c1",
-    "foundationdate": "['2017', '7', '3']",
+    "foundationdate": [
+        "2017",
+        "7",
+        "3"
+    ],
     "detail_information": "안녕하세요 4차 산업혁명 동아리 테이브입니다.",
     "self_image": "image1",
     "card_image": null,
     "telephone": "01012345678",
     "email": "Tave@naver.com",
     "review": [
-        "좋은 동아리입니다",
-        "추천합니다"
+        {
+            "김정우": "좋은 동아리입니다!"
+        },
+        {
+            "김현조": "추천합니다!"
+        }
     ],
     "club_id": -1,
     "FAQ": [
-        [
-            "경쟁률은 어느정도인가요?",
-            "3:1입니다"
-        ],
-        [
-            "다음 모집은 언제인가요?",
-            "확정되지 않았습니다"
-        ]
+        {
+            "Q": "활동 기간은 어느정도인가요?",
+            "A": "1년입니다."
+        },
+        {
+            "Q": "무슨 요일에 활동하나요?",
+            "A": "토요일에 활동합니다."
+        }
     ]
 }
-
 
 #FAQ는 질문 + 답변
