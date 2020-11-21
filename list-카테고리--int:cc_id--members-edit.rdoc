@@ -1,0 +1,15 @@
+list/카테고리/<int:cc_id>/members/edit
+
+GET: list/카테고리/<int:cc_id>/members와 동일
+
+HTTP 200 OK
+Allow: GET, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+[
+    {
+        "club_id": -3,
+        "member": "OrderedDict([('owner', OrderedDict([('0', '1')])), ('guest', OrderedDict([('0', '2'), ('1', '3')]))])"
+    }
+]
