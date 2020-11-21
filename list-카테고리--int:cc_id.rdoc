@@ -32,3 +32,6 @@ Vary: Accept
         ]
     ]
 }
+
+
+#FAQ는 질문 + 답변
