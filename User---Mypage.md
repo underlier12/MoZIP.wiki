@@ -68,8 +68,20 @@ user_id 일치시 GET 허용
 
 **<li> mypage/<int:user_id>/introduction/ </li>**
 -user_id 일치시 GET,POST,PUT 허용
-
-![mypage_introduction](https://github.com/underlier12/MoZIP/blob/develop/back/images/mypage/my_page_introduction.PNG)
+[<br>
+    {<br>
+        "Q1": "당신은 몇 살입니까?",<br>
+        "A1": "저는 22살이에요"<br>
+    },<br>
+    {<br>
+        "Q1": "당신은 어디 사세요??",<br>
+        "A1": "저는 서울 성북구에 삽니다."<br>
+    },<br>
+    {<br>
+        "Q1": "무슨 전공이시나요?",<br>
+        "A1": "동덕여자대학교 정보통계학과"<br>
+    }<br>
+]<br>
 
 
 **<li> mypage/<int:user_id>/-<int:ci_id>/notice/ </li>**
