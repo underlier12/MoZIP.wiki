@@ -1,4 +1,4 @@
-<li> mypage/<int:user_id>/ </li>
+**<li> mypage/user_id/ </li>**
 user_id 일치시 GET 허용
 [<br>
     { //나의 프로필<br>
@@ -40,7 +40,7 @@ user_id 일치시 GET 허용
         ]<br>
     ]<br>
 ]
-<li> mypage/<int:user_id>/edit/ </li>
+**<li> mypage/<int:user_id>/edit/ </li>**
 -user_id 일치시 GET,POST,PUT 허용<br>
 
 {<br>
@@ -60,19 +60,19 @@ user_id 일치시 GET 허용
 }<br>
 
 
-<li> mypage/<int:user_id>/status/</li>
+**<li> mypage/<int:user_id>/status/</li>**
 -user_id 일치시 GET허용
 
 ![mypage_introduction](https://github.com/underlier12/MoZIP/blob/develop/back/images/mypage/mypage_status.PNG)
 
 
-<li> mypage/<int:user_id>/introduction/ </li>
+**<li> mypage/<int:user_id>/introduction/ </li>**
 -user_id 일치시 GET,POST,PUT 허용
 
 ![mypage_introduction](https://github.com/underlier12/MoZIP/blob/develop/back/images/mypage/my_page_introduction.PNG)
 
 
-<li> mypage/<int:user_id>/-<int:ci_id>/notice/ </li>
+**<li> mypage/<int:user_id>/-<int:ci_id>/notice/ </li>**
 
 
 -ci_id 일치시 GET 허용
