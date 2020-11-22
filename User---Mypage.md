@@ -1,63 +1,63 @@
 <li> mypage/<int:user_id>/ </li>
 user_id 일치시 GET 허용
-[
-    { //나의 프로필
-        "group": "g1",
-        "name": "홍길동",
-        "education": "OrderedDict([('school', '멍멍대학교'), ('major', '예돌예돌학과')])", //아래에 school과 major로 풀어 나오므로 무시
-        "grader": "gr1",
-        "states": "s1",
-        "birthday": "19990342",
-        "telephone": "010839849353",
-        "email": "tutu@naver.com",
-        "address": "경기도 성남시",
-        "self_image": "dd",
-        "user_id": 1,
-        "school": "멍멍대학교", //education 파트
-        "major": "예돌예돌학과"
-    },
-    [//내가 지원한 동아리의 club_id 리스트
-        -1,    
-        -2
-    ],
-    [
-        [//내가 소속된 동아리의 이름, 설명, 이미지 리스트
-            "Tave0",        
-            "국내 최초 4차 산업 혁명 동아리",
-            "image0"
-        ],
-        [
-            "Tave1",
-            "국내 최초 5차 산업 혁명 동아리",
-            "image1"
-        ]
-    ],
-    [//개설 요청한 동아리의 이름,설명,상태(미확인,승인,승인불가로 구분됨) 리스트
-        [
-            "new club",
-            "안녕하세요 새로운 클럽,new club입니다.",
-            "승인"
-        ]
-    ]
+[<br>
+    { //나의 프로필<br>
+        "group": "g1",<br>
+        "name": "홍길동",<br>
+        "education": "OrderedDict([('school', '멍멍대학교'), ('major', '예돌예돌학과')])", //아래에 school과 major로 풀어 나오므로 무시<br>
+        "grader": "gr1",<br>
+        "states": "s1",<br>
+        "birthday": "19990342",<br>
+        "telephone": "010839849353",<br>
+        "email": "tutu@naver.com",<br>
+        "address": "경기도 성남시",<br>
+        "self_image": "dd",<br>
+        "user_id": 1,<br>
+        "school": "멍멍대학교", //education 파트<br>
+        "major": "예돌예돌학과"<br>
+    },<br>
+    [//내가 지원한 동아리의 club_id 리스트<br>
+        -1,    <br>
+        -2<br>
+    ],<br>
+    [<br>
+        [//내가 소속된 동아리의 이름, 설명, 이미지 리스트<br>
+            "Tave0",        <br>
+            "국내 최초 4차 산업 혁명 동아리", <br>
+            "image0"<br>
+        ],<br>
+        [<br>
+            "Tave1",<br>
+            "국내 최초 5차 산업 혁명 동아리",<br>
+            "image1"<br>
+        ]<br>
+    ],<br>
+    [//개설 요청한 동아리의 이름,설명,상태(미확인,승인,승인불가로 구분됨) 리스트<br>
+        [<br>
+            "new club",<br>
+            "안녕하세요 새로운 클럽,new club입니다.",<br>
+            "승인"<br>
+        ]<br>
+    ]<br>
 ]
 <li> mypage/<int:user_id>/edit/ </li>
--user_id 일치시 GET,POST,PUT 허용
+-user_id 일치시 GET,POST,PUT 허용<br>
 
-{
-    "group": "g1",
-    "name": "홍길동",
-    "education": "OrderedDict([('school', '멍멍대학교'), ('major', '예돌예돌학과')])", //아래에 school, major로 사용하므로 무시
-    "grader": "gr1",
-    "states": "s1",
-    "birthday": "19990342",
-    "telephone": "010839849353",
-    "email": "tutu@naver.com",
-    "address": "경기도 성남시",
-    "self_image": "dd",
-    "user_id": 1,
-    "school": "멍멍대학교", //education 부분
-    "major": "예돌예돌학과"
-}
+{<br>
+    "group": "g1",<br>
+    "name": "홍길동",<br>
+    "education": "OrderedDict([('school', '멍멍대학교'), ('major', '예돌예돌학과')])", //아래에 school, major로 사용하므로 무시<br>
+    "grader": "gr1",<br>
+    "states": "s1",<br>
+    "birthday": "19990342",<br>
+    "telephone": "010839849353",<br>
+    "email": "tutu@naver.com",<br>
+    "address": "경기도 성남시",<br>
+    "self_image": "dd",<br>
+    "user_id": 1,<br>
+    "school": "멍멍대학교", //education 부분<br>
+    "major": "예돌예돌학과"<br>
+}<br>
 
 
 <li> mypage/<int:user_id>/status/</li>
