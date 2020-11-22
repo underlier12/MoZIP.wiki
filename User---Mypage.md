@@ -1,4 +1,4 @@
-**<li> mypage/user_id/ </li>**
+**<li> mypage/<int:user_id>/ </li>**
 user_id 일치시 GET 허용
 [<br>
     { //나의 프로필<br>
