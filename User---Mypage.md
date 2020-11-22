@@ -63,7 +63,24 @@ user_id 일치시 GET 허용
 **<li> mypage/<int:user_id>/status/</li>**
 -user_id 일치시 GET허용
 
-![mypage_introduction](https://github.com/underlier12/MoZIP/blob/develop/back/images/mypage/mypage_status.PNG)
+[<br>
+    [<br>
+        {<br>
+            "user_id": 1,<br>
+            "states": "모집중",//모집안함,모집중,서류진행중,면접진행중,회비 입금대기중 으로 구분<br>
+            "club_in": "['30', '서울특별시 마포구', ['학생', '직장인'], '시기미정', '테이브 모집중']"<br> //밑에 나오므로 무시
+        },<br>
+        [<br>
+            "30",//모집 인원<br> 
+            "서울특별시 마포구",//모임 장소<br>
+            [//target<br> 
+                "학생",<br>
+                "직장인"<br>
+            ],<br>
+            "시기미정",<br> //모임 시간
+            "테이브 모집중"<br> //설명
+        ]<br>
+    ],<br>
 
 
 **<li> mypage/<int:user_id>/introduction/ </li>**
