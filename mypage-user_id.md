@@ -4,7 +4,6 @@ user_id 일치시 GET 허용
     { //나의 프로필<br>
         "group": "g1",<br>
         "name": "홍길동",<br>
-        "education": "OrderedDict([('school', '멍멍대학교'), ('major', '예돌예돌학과')])", //아래에 school과 major로 풀어 나오므로 무시<br>
         "grader": "gr1",<br>
         "states": "s1",<br>
         "birthday": "19990342",<br>
@@ -13,15 +12,28 @@ user_id 일치시 GET 허용
         "address": "경기도 성남시",<br>
         "self_image": "dd",<br>
         "user_id": 1,<br>
-        "school": "멍멍대학교", //education 파트<br>
-        "major": "예돌예돌학과"<br>
+        "education": {<br>
+            "school": "멍멍대학교",<br>
+            "major": "예돌예돌학과"<br>
+        }<br>
     },<br>
-    [//내가 지원한 동아리의 club_id 리스트<br>
-        -1,    <br>
-        -2<br>
-    ],<br>
+        "apply_list": {<br>
+            "applying": [<br>
+                -1,<br>
+                -3<br>
+            ],<br>
+            "applied": [<br>
+                -2,<br>
+                -4,<br>
+                -5,<br>
+                -6<br>
+            ]<br>
+        }<br>
+    },<br>
+    {//내가 소속된 동아리의 이름, 설명, 이미지 리스트,동아리에서의 나의 직위(owner,guest로 구분)<br>
+        "my_club": [<br>
     [<br>
-        [//내가 소속된 동아리의 이름, 설명, 이미지 리스트,동아리에서의 나의 직위(owner,guest로 구분)<br>
+        [<br>
             "Tave0",        <br>
             "국내 최초 4차 산업 혁명 동아리", <br>
             "image0"<br>
@@ -34,7 +46,10 @@ user_id 일치시 GET 허용
             "guest" <br>
         ]<br>
     ],<br>
-    [//개설 요청한 동아리의 이름,설명,상태(미확인,승인,승인불가로 구분됨) 리스트<br>
+}<br>
+{<br>
+        "clubs_on_approval_process": //개설 요청한 동아리의 이름,설명,상태(미확인,승인,승인불가로 구분됨) 리스트<br>
+    [<br>
         [<br>
             "new club",<br>
             "안녕하세요 새로운 클럽,new club입니다.",<br>
@@ -42,13 +57,14 @@ user_id 일치시 GET 허용
         ]<br>
     ]<br>
 ]
+}
+]
 **<li> mypage/<int:user_id>/edit/ </li>**
 -user_id 일치시 GET,POST,PUT 허용<br>
 
 {<br>
     "group": "g1",<br>
     "name": "홍길동",<br>
-    "education": "OrderedDict([('school', '멍멍대학교'), ('major', '예돌예돌학과')])", //아래에 school, major로 사용하므로 무시<br>
     "grader": "gr1",<br>
     "states": "s1",<br>
     "birthday": "19990342",<br>
@@ -57,8 +73,10 @@ user_id 일치시 GET 허용
     "address": "경기도 성남시",<br>
     "self_image": "dd",<br>
     "user_id": 1,<br>
-    "school": "멍멍대학교", //education 부분<br>
-    "major": "예돌예돌학과"<br>
+    "education": {<br>
+            "school": "멍멍대학교",<br>
+            "major": "예돌예돌학과"<br>
+        }<br>
 }<br>
 
 
@@ -70,8 +88,9 @@ user_id 일치시 GET 허용
         {<br>
             "user_id": 1,<br>
             "states": "모집중",//모집안함,모집중,서류진행중,면접진행중,회비 입금대기중 으로 구분<br>
-            "club_in": "['30', '서울특별시 마포구', ['학생', '직장인'], '시기미정', '테이브 모집중']"<br> //밑에 나오므로 무시
         },<br>
+       {<br>
+            "club_in": <br>
         [<br>
             "30",//모집 인원<br> 
             "서울특별시 마포구",//모임 장소<br>
@@ -82,6 +101,7 @@ user_id 일치시 GET 허용
             "시기미정",<br> //모임 시간
             "테이브 모집중"<br> //설명
         ]<br>
+     }<br>
     ],<br>
 
 
