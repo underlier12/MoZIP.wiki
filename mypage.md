@@ -59,3 +59,4 @@ user_id 일치시 GET 허용
 ]
 }
 ]
+![mypage](https://github.com/underlier12/MoZIP/blob/develop/back/images/mypage/my_page.PNG)
