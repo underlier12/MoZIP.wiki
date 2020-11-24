@@ -18,4 +18,4 @@ mypage/user_id/status <br>
         }
     ],
 
-![image](https://github.com/underlier12/MoZIP/wiki/mypage_status)
+![image](https://github.com/underlier12/MoZIP/blob/develop/back/images/mypage/mypage_status.PNG)
