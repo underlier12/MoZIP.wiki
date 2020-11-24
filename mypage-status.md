@@ -17,3 +17,5 @@ mypage/user_id/status <br>
             }
         }
     ],
+
+![image](https://github.com/underlier12/MoZIP/wiki/mypage-status)
