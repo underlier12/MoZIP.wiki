@@ -1,5 +1,5 @@
-mypage/user_id/edit
--user_id를 parameter로 받아 GET,POST,PUT 허용
+mypage/user_id/edit<br>
+-user_id를 parameter로 받아 GET,POST,PUT 허용<br>
 {
     "group": "g1",
     "name": "홍길동",
