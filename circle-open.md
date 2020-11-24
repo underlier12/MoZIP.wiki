@@ -17,3 +17,5 @@ circle/open/?user_id=1
         }
     },
 ]
+
+![image](https://github.com/underlier12/MoZIP/blob/develop/back/images/circle-open/circle_open.PNG)
