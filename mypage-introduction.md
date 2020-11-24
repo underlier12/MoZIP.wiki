@@ -15,4 +15,4 @@ user_id를 parameter로 받아 GET허용<br>
     }
 ]
 
-![image](https://github.com/underlier12/MoZIP/blob/develop/back/images/mypage/mypage_introduction.PNG)
+![image](https://github.com/underlier12/MoZIP/blob/develop/back/images/mypage/my_page_introduction.PNG)
