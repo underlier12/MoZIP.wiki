@@ -1,4 +1,6 @@
- {
+recruit/club_id/applicants
+-club_id를 parameter로 받아 GET을 허용한다. 
+{
         "user_id": 1,
         "name": "홍길동",
         "self_image": "dd"
@@ -9,4 +11,4 @@
         "self_image": "dd"
     }
 
-apply_list에서 club_id이 존재하면 해당 유저의 user_id, name, self_image를 GET 해온다.
+![image](https://github.com/underlier12/MoZIP/blob/develop/back/images/recruit/recruit_applicants.PNG)
