@@ -16,3 +16,5 @@ mypage/user_id/edit<br>
         "major": "예돌예돌학과"
     }
 }
+
+[!](https://github.com/underlier12/MoZIP/blob/develop/back/images/mypage/my_page_edit.PNG)
