@@ -14,3 +14,5 @@ user_id를 parameter로 받아 GET허용<br>
         "A1": "동덕여자대학교 정보통계학과"
     }
 ]
+
+![image](https://github.com/underlier12/MoZIP/blob/develop/back/images/mypage/mypage_introduction.PNG)
