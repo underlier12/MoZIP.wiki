@@ -17,4 +17,4 @@ mypage/user_id/edit<br>
     }
 }
 
-[!image](https://github.com/underlier12/MoZIP/blob/develop/back/images/mypage/mypage_edit.PNG)
+![image](https://github.com/underlier12/MoZIP/blob/develop/back/images/mypage/mypage_edit.PNG)
