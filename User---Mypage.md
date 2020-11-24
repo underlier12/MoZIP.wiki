@@ -1,1 +1,1 @@
-<a href="https://github.com/underlier12/MoZIP/wiki/mypage-user_id">
+<a href="https://github.com/underlier12/MoZIP/wiki/mypage-user_id">user/mypage</a>
